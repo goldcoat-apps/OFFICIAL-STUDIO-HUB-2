@@ -1,0 +1,6 @@
+{
+  "name": "Official Studio Hub 2 Games & Apps",
+  "description": "Fast, mobile-first PWA launcher for Official Studio Hub 2 games and creative apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
